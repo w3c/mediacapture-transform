@@ -232,10 +232,10 @@ It is defined by running the following steps:
 </dd>
 
 <dt><dfn attribute for=MediaStreamTrackProcessor>discardedFrames</dfn></dt>
-<dd>Returns the value of |processor|.`[[numDiscardedFrames]]`.</dd>
+<dd>The getter steps are to return [=this=].`[[numDiscardedFrames]]`.</dd>
 
 <dt><dfn attribute for=MediaStreamTrackProcessor>totalFrames</dfn></dt>
-<dd>Returns the value of |processor|.`[[numTotalFrames]]`.</dd>
+<dd>The getter steps are to return [=this=].`[[numTotalFrames]]`.</dd>
 
 </dl>
 
