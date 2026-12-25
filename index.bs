@@ -241,17 +241,17 @@ It is defined by running the following steps:
 
 ### Handling interaction with the track ### {#processor-handling-interaction-with-track}
 When the `[[track]]` of a {{MediaStreamTrackProcessor}} |processor| delivers a
-frame to |processor|, the UA MUST execute the [=handleNewFrame=] algorithm
-with |processor| as parameter.
+frame |frame| to |processor|, the UA MUST execute the [=handleNewFrame=] algorithm
+with |processor| and |frame| as parameters.
 
-The <dfn>handleNewFrame</dfn> algorithm is given a |processor| as input.
+The <dfn>handleNewFrame</dfn> algorithm is given a |processor| and |frame| as input.
 It is defined by running the following steps:
 1. If |processor|.`[[queue]]` has |processor|.`[[maxBufferSize]]` elements, run the following steps:
     1. Let |droppedFrame| be the result of [=queue/dequeueing=] |processor|.`[[queue]]`.
     1. Run the [=Close VideoFrame=] algorithm with |droppedFrame|.
     1. Increment |processor|.`[[numDiscardedFrames]]` by 1.
 1. Increment |processor|.`[[numTotalFrames]]` by 1.
-1. [=queue/Enqueue=] the new frame media data in |processor|.`[[queue]]`.
+1. [=queue/Enqueue=] |frame| in |processor|.`[[queue]]`.
 1. [=Queue a task=] to run the [=maybeReadFrame=] algorithm with |processor| as parameter.
 
 At any time, the UA MAY [=list/remove=] any frame from |processor|.`[[queue]]`.
