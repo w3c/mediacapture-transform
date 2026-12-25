@@ -225,7 +225,7 @@ It is defined by running the following steps:
 1. If |processor|.`[[isClosed]]` is true, abort these steps.
 1. Disconnect |processor| from |processor|.`[[track]]`. The mechanism to do this is UA specific and the result is that |processor| is no longer a sink of |processor|.`[[track]]`, or the {{MediaStreamTrack}} referenced by it.
 1. Set |processor|.`[[track]]` to null.
-1. [$ReadableStreamDefaultControllerClose|Close$] |processor|.{{MediaStreamTrackProcessor/readable}}.[=ReadableStream/[[controller]]=].
+1. [=ReadableStream/Close=] |processor|.{{MediaStreamTrackProcessor/readable}}.
 1. [=list/Empty=] |processor|.`[[queue]]`.
 1. Set |processor|.`[[isClosed]]` to true.
 
