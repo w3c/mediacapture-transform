@@ -41,7 +41,7 @@ provide access to such functionality.
 This specification provides access to raw media,
 which is the output of a media source such as a camera, microphone, screen capture,
 or the decoder part of a codec and the input to the
-decoder part of a codec. The processed media can be consumed by any destination
+encoder part of a codec. The processed media can be consumed by any destination
 that can take a MediaStreamTrack, including HTML &lt;video&gt; tags,
 RTCPeerConnection, canvas or MediaRecorder.
 
