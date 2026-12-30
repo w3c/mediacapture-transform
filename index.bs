@@ -94,7 +94,7 @@ When a new frame arrives to the
 {{MediaStreamTrackProcessor}}, if the queue has reached its maximum size,
 the oldest frame will be removed from the queue, and the new frame will be
 added to the queue. This means that for the particular case of a queue
-with a maximum size of 1, if there is a queued frame, it will aways be
+with a maximum size of 1, if there is a queued frame, it will always be
 the most recent one.
 
 The UA is also free to remove any frames from the queue at any time. The UA
@@ -307,7 +307,7 @@ MediaStream model</a> that generates its frames from a Stream of {{VideoFrame}} 
 attributes: a {{VideoTrackGenerator/writable}} {{WritableStream}} and a
 {{VideoTrackGenerator/track}} {{MediaStreamTrack}}.
 
-The {{VideoTrackGenerator}} is the underlying sink] of its
+The {{VideoTrackGenerator}} is the underlying sink of its
 {{VideoTrackGenerator/writable}} attribute. The {{VideoTrackGenerator/track}} attribute
 is the output. Further tracks connected to the same {{VideoTrackGenerator}} can be
 created using the {{MediaStreamTrack/clone}} method on the
@@ -682,7 +682,7 @@ Examples include the case where the result of a background blurring function sho
 be both displayed in a self-view and encoded using a {{VideoEncoder}}.
 
 For cases where both consumers are consuming unprocessed frames, and synchronization
-is not desired, instantianting multiple {{MediaStreamTrackProcessor}} objects is a robust solution.
+is not desired, instantiating multiple {{MediaStreamTrackProcessor}} objects is a robust solution.
 
 For cases where both consumers intend to convert the result of a processing step into a
 {{MediaStreamTrack}}
