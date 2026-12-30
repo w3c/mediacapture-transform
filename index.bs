@@ -269,7 +269,7 @@ When the `[[track]]` of a {{MediaStreamTrackProcessor}} |processor|
 [=track|ends=], the [=processorClose=] algorithm must be
 executed with |processor| as parameter.
 
-### MediaStreamTrackHandle ### {#mediastreamtrackhandle}
+<h4 id="mediastreamtrackhandle-interface" oldids="mediastreamtrackhandle①">MediaStreamTrackHandle</h4>
 
 The {{MediaStreamTrackHandle}} interface represents a proxy to a {{MediaStreamTrack}} object that is useful for making a DedicatedWorkerGlobalScope {{MediaStreamTrackProcessor}} a sink to a {{MediaStreamTrack}} living in another context.
 
